@@ -14,6 +14,7 @@ entities:
   - check_in_date
   - check_out_date
   - number_of_guests
+  - time
 
 slots:
   city:
@@ -32,34 +33,40 @@ slots:
     type: text
     influence_conversation: false
     mappings:
-      - type: from_text
+      - type: from_entity
+        entity: time
         conditions:
           - active_loop: hotel_booking_form
             requested_slot: check_in_date
-
+            
   check_out_date:
     type: text
     influence_conversation: false
     mappings:
-      - type: from_text
+      - type: from_entity
+        entity: time
         conditions:
           - active_loop: hotel_booking_form
             requested_slot: check_out_date
 
+  
   number_of_guests:
     type: float
     influence_conversation: false
     mappings:
+      # This allows the slot to be filled by Duckling's 'number' 
+      # even in the very first 'book_hotel' message
       - type: from_entity
-        entity: number_of_guests
+        entity: number
         intent: book_hotel
-        conditions:
-          - active_loop: hotel_booking_form
+      
+      # This allows the slot to be filled when the form specifically asks for it
       - type: from_entity
-        entity: number_of_guests
+        entity: number
         conditions:
           - active_loop: hotel_booking_form
             requested_slot: number_of_guests
+            
       - type: from_text
         conditions:
           - active_loop: hotel_booking_form

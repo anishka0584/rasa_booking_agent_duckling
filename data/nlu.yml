@@ -1,7 +1,6 @@
 version: "3.1"
 
 nlu:
-
 - intent: greet
   examples: |
     - hi
@@ -30,14 +29,13 @@ nlu:
     - Want to make a hotel reservation
     - Help me find a hotel
     
-    - book a hotel for [tomorrow](check_in_date)
-    - I want to book a hotel [tomorrow](check_in_date)
-    - book a hotel starting [tomorrow](check_in_date)
-    - I need a hotel from [tomorrow](check_in_date)
-    - book hotel [tomorrow](check_in_date) in [Mumbai](city)
-    - I want to book a hotel in [Goa](city) from [tomorrow](check_in_date)
+    - book a hotel for tomorrow
+    - I want to book a hotel tomorrow
+    - book a hotel starting tomorrow
+    - I need a hotel from tomorrow
+    - book hotel tomorrow in [Mumbai](city)
+    - I want to book a hotel in [Goa](city) from tomorrow
     
-    # With city
     - I want to book a hotel in [Delhi](city)
     - Book a hotel in [Mumbai](city)
     - I need a hotel in [Bangalore](city)
@@ -51,85 +49,82 @@ nlu:
     - Book a hotel in [Ahmedabad](city)
     - Looking for hotels in [Lucknow](city)
     
-    # With number of guests
-    - I want to book a hotel for [1](number_of_guests) person
-    - I want to book a hotel for [2](number_of_guests) people
-    - I want to book a hotel for [3](number_of_guests) people
-    - I want to book a hotel for [4](number_of_guests) people
-    - I want to book a hotel for [5](number_of_guests) people
-    - I want to book a hotel for [6](number_of_guests) people
-    - I want to book a hotel for [7](number_of_guests) people
-    - I want to book a hotel for [8](number_of_guests) people
-    - I want to book a hotel for [10](number_of_guests) people
-    - I want to book a hotel for [12](number_of_guests) people
-    - Book a hotel for [2](number_of_guests) guests
-    - Book a hotel for [3](number_of_guests) guests
-    - Book a hotel for [4](number_of_guests) guests
-    - Book a hotel for [5](number_of_guests) guests
-    - Book a hotel for [6](number_of_guests) guests
-    - Need a hotel for [2](number_of_guests) people
-    - Need a hotel for [4](number_of_guests) people
-    - Looking for a hotel for [3](number_of_guests) guests
-    - We are [5](number_of_guests) people
-    - Party of [4](number_of_guests)
-    - [2](number_of_guests) adults
+   
+    - I want to book a hotel for 1 person
+    - I want to book a hotel for 2 people
+    - I want to book a hotel for 3 people
+    - I want to book a hotel for 4 people
+    - I want to book a hotel for 5 people
+    - I want to book a hotel for 6 people
+    - I want to book a hotel for 7 people
+    - I want to book a hotel for 8 people
+    - I want to book a hotel for 10 people
+    - I want to book a hotel for 12 people
+    - Book a hotel for 2 guests
+    - Book a hotel for 3 guests
+    - Book a hotel for 4 guests
+    - Book a hotel for 5 guests
+    - Book a hotel for 6 guests
+    - Need a hotel for 2 people
+    - Need a hotel for 4 people
+    - Looking for a hotel for 3 guests
+    - We are 5 people
+    - Party of 4
+    - 2 adults
     
-    # With city and guests
-    - Book a hotel in [Goa](city) for [4](number_of_guests) guests
-    - I want a hotel in [Mumbai](city) for [2](number_of_guests) people
-    - Need a hotel in [Delhi](city) for [3](number_of_guests) guests
-    - Book a hotel in [Bangalore](city) for [5](number_of_guests) people
-    - I want to stay in [Pune](city) for [3](number_of_guests) people
-    - Looking for a hotel in [Chennai](city) for [4](number_of_guests) guests
-    - Reserve a hotel in [Hyderabad](city) for [6](number_of_guests) people
-    - Find me a hotel in [Kolkata](city) for [2](number_of_guests) guests
     
-    - book a hotel from [1 jan](check_in_date)
-    - I want to book a hotel from [5 may](check_in_date)
-    - book a hotel from [10 june](check_in_date)
-    - I need a hotel from [15 july](check_in_date)
-    - book from [20 aug](check_in_date)
-    - I want a hotel from [25 sep](check_in_date)
-    - book a hotel from [1 jan](check_in_date) to [5 jan](check_out_date)
-    - I want to book from [5 may](check_in_date) to [10 may](check_out_date)
-    - book from [10 june](check_in_date) until [15 june](check_out_date)
-    - I need a hotel from [1 july](check_in_date) till [5 july](check_out_date)
-    - book a hotel from [20 aug](check_in_date) to [25 aug](check_out_date)
-
-    - book a hotel on [1 jan](check_in_date)
-    - I want to book a hotel on [5 may](check_in_date)
-    - book on [10 june](check_in_date)
-    - I need a hotel on [15 july](check_in_date)
-
-
-    # With dates
-    - I want to book a hotel on [5 dec](check_in_date)
-    - Book a hotel from [10 jan](check_in_date)
-    - I want to book a hotel in [Bangalore](city) on [5 dec](check_in_date)
-    - Book a hotel in [Chennai](city) from [10 jan](check_in_date)
-    - I need a hotel from [15 march](check_in_date) to [20 march](check_out_date)
-    - Book a hotel from [1 may](check_in_date) to [5 may](check_out_date)
-    - I want a hotel from [7 june](check_in_date) to [10 june](check_out_date)
+    - Book a hotel in [Goa](city) for 4 guests
+    - I want a hotel in [Mumbai](city) for 2 people
+    - Need a hotel in [Delhi](city) for 3 guests
+    - Book a hotel in [Bangalore](city) for 5 people
+    - I want to stay in [Pune](city) for 3 people
+    - Looking for a hotel in [Chennai](city) for 4 guests
+    - Reserve a hotel in [Hyderabad](city) for 6 people
+    - Find me a hotel in [Kolkata](city) for 2 guests
     
-    # With city, dates, and guests
-    - Book a hotel in [Delhi](city) on [7 may](check_in_date) for [2](number_of_guests) guests
-    - I want to book a hotel in [Mumbai](city) for [8](number_of_guests) people on [15 june](check_in_date)
-    - Need a hotel in [Bangalore](city) from [1 july](check_in_date) to [5 july](check_out_date) for [3](number_of_guests) people
-    - Book a hotel in [Chennai](city) for [4](number_of_guests) guests from [10 aug](check_in_date) to [15 aug](check_out_date)
-    - I want to stay in [Goa](city) for [2](number_of_guests) people from [20 dec](check_in_date) to [25 dec](check_out_date)
-    - Reserve a hotel in [Pune](city) on [5 sep](check_in_date) for [5](number_of_guests) guests
-    - Find me a hotel in [Hyderabad](city) for [3](number_of_guests) people on [12 oct](check_in_date)
-    - I need accommodation in [Jaipur](city) from [8 nov](check_in_date) for [6](number_of_guests) people
-    - book a hotel from [1 may](check_in_date) to [5 may](check_out_date)
-    - I want a hotel from [5 july](check_in_date) to [8 july](check_out_date)
-    - book from [2 sep](check_in_date) to [4 sep](check_out_date)
-    - I need a hotel from [10 june](check_in_date) until [15 june](check_out_date)
-    - from [1 jan](check_in_date) till [5 jan](check_out_date)
+    - book a hotel from 1 jan
+    - I want to book a hotel from 5 may
+    - book a hotel from 10 june
+    - I need a hotel from 15 july
+    - book from 20 aug
+    - I want a hotel from 25 sep
+    - book a hotel from 1 jan to 5 jan
+    - I want to book from 5 may to 10 may
+    - book from 10 june until 15 june
+    - I need a hotel from 1 july till 5 july
+    - book a hotel from 20 aug to 25 aug
 
+    - book a hotel on 1 jan
+    - I want to book a hotel on 5 may
+    - book on 10 june
+    - I need a hotel on 15 july
+
+    
+    - I want to book a hotel on 5 dec
+    - Book a hotel from 10 jan
+    - I want to book a hotel in [Bangalore](city) on 5 dec
+    - Book a hotel in [Chennai](city) from 10 jan
+    - I need a hotel from 15 march to 20 march
+    - Book a hotel from 1 may to 5 may
+    - I want a hotel from 7 june to 10 june
+    
+    
+    - Book a hotel in [Delhi](city) on 7 may for 2 guests
+    - I want to book a hotel in [Mumbai](city) for 8 people on 15 june
+    - Need a hotel in [Bangalore](city) from 1 july to 5 july for 3 people
+    - Book a hotel in [Chennai](city) for 4 guests from 10 aug to 15 aug
+    - I want to stay in [Goa](city) for 2 people from 20 dec to 25 dec
+    - Reserve a hotel in [Pune](city) on 5 sep for 5 guests
+    - Find me a hotel in [Hyderabad](city) for 3 people on 12 oct
+    - I need accommodation in [Jaipur](city) from 8 nov for 6 people
+    - book a hotel from 1 may to 5 may
+    - I want a hotel from 5 july to 8 july
+    - book from 2 sep to 4 sep
+    - I need a hotel from 10 june until 15 june
+    - from 1 jan till 5 jan
 
 - intent: inform
   examples: |
-    # Cities
     - [Bangalore](city)
     - [Mumbai](city)
     - [Delhi](city)
@@ -159,256 +154,248 @@ nlu:
     - The destination is [Delhi](city)
     - I'll be in [Kolkata](city)
     
-    # Check-in dates - January to December
-        - [today](check_in_date)
-    - [tomorrow](check_in_date)
-    - [tmrw](check_in_date)
-    - [day after tomorrow](check_in_date)
-    - [next week](check_in_date)
     
-    # Check-in dates with context
-    - [1 jan](check_in_date)
-    - [5 jan](check_in_date)
-    - [10 july](check_in_date)
-    - [5 july](check_in_date)
-    - [2 sep](check_in_date)
-    - check in on [10 june](check_in_date)
-    - checking in on [5 july](check_in_date)
-    - arriving on [5 may](check_in_date)
-    - arrival on [10 july](check_in_date)
-    - my check in date is [1 july](check_in_date)
-    - I will arrive on [15 august](check_in_date)
-    - starting from [3 dec](check_in_date)
-    - from [5 july](check_in_date)
-    - on [5 july](check_in_date)
-    - [5 july](check_in_date) check in
-    - [tomorrow](check_in_date)
-    - checking in [tomorrow](check_in_date)
-    - [today](check_in_date)
+    - today
+    - tomorrow
+    - tmrw
+    - day after tomorrow
+    - next week
+    
+    
+    - 1 jan
+    - 5 jan
+    - 10 july
+    - 5 july
+    - 2 sep
+    - check in on 10 june
+    - checking in on 5 july
+    - arriving on 5 may
+    - arrival on 10 july
+    - my check in date is 1 july
+    - I will arrive on 15 august
+    - starting from 3 dec
+    - from 5 july
+    - on 5 july
+    - 5 july check in
+    - tomorrow
+    - checking in tomorrow
+    - today
+    - 15 jan
+    - 20 jan
+    - 25 jan
+    - 30 jan
+    - 1 feb
+    - 5 feb
+    - 10 feb
+    - 14 feb
+    - 20 feb
+    - 28 feb
+    - 1 march
+    - 5 march
+    - 10 march
+    - 15 march
+    - 20 march
+    - 25 march
+    - 1 april
+    - 5 april
+    - 10 april
+    - 15 april
+    - 20 april
+    - 1 may
+    - 5 may
+    - 7 may
+    - 10 may
+    - 15 may
+    - 20 may
+    - 1 june
+    - 5 june
+    - 10 june
+    - 15 june
+    - 20 june
+    - 1 july
+    - 5 july
+    - 10 july
+    - 15 july
+    - 20 july
+    - 1 aug
+    - 5 aug
+    - 10 aug
+    - 15 aug
+    - 20 aug
+    - 1 sep
+    - 5 sep
+    - 10 sep
+    - 15 sep
+    - 20 sep
+    - 1 oct
+    - 5 oct
+    - 10 oct
+    - 15 oct
+    - 20 oct
+    - 1 nov
+    - 5 nov
+    - 10 nov
+    - 15 nov
+    - 20 nov
+    - 1 dec
+    - 5 dec
+    - 10 dec
+    - 15 dec
+    - 20 dec
+    - 25 dec
+    - jan 1
+    - jan 10
+    - feb 5
+    - march 15
+    - april 20
+    - may 7
+    - june 10
+    - july 5
+    - aug 15
+    - sep 2
+    - oct 12
+    - nov 8
+    - dec 25
+    - check in on 10 june
+    - my check in date is 1 july
+    - I will arrive on 15 august
+    - starting from 3 dec
+    - arriving on 5 may
+    - check in is 20 june
+    - I'll be there on 12 july
+    
+    
+    - tomorrow
+    - today
+    - day after tomorrow
+    - leaving tomorrow
+    - checking out tomorrow
+    - 3 jan
+    - 8 jan
+    - 12 jan
+    - 18 jan
+    - 22 jan
+    - 28 jan
+    - 3 feb
+    - 8 feb
+    - 12 feb
+    - 17 feb
+    - 22 feb
+    - 3 march
+    - 8 march
+    - 12 march
+    - 18 march
+    - 22 march
+    - 28 march
+    - 3 april
+    - 8 april
+    - 12 april
+    - 18 april
+    - 22 april
+    - 3 may
+    - 8 may
+    - 10 may
+    - 12 may
+    - 18 may
+    - 22 may
+    - 3 june
+    - 8 june
+    - 12 june
+    - 18 june
+    - 22 june
+    - 3 july
+    - 8 july
+    - 12 july
+    - 18 july
+    - 22 july
+    - 3 aug
+    - 8 aug
+    - 12 aug
+    - 18 aug
+    - 22 aug
+    - 3 sep
+    - 8 sep
+    - 12 sep
+    - 18 sep
+    - 22 sep
+    - 3 oct
+    - 8 oct
+    - 12 oct
+    - 18 oct
+    - 22 oct
+    - 3 nov
+    - 8 nov
+    - 12 nov
+    - 18 nov
+    - 22 nov
+    - 3 dec
+    - 8 dec
+    - 12 dec
+    - 18 dec
+    - 22 dec
+    - 28 dec
+    - jan 3
+    - jan 12
+    - feb 8
+    - march 18
+    - april 22
+    - may 10
+    - june 12
+    - july 8
+    - aug 18
+    - sep 4
+    - oct 15
+    - nov 12
+    - dec 28
+    - check out on 12 june
+    - leaving on 5 july
+    - my checkout date is 20 august
+    - until 8 dec
+    - departure on 15 may
+    - checking out on 22 june
+    - I'll leave on 18 july
 
-    - [1 jan](check_in_date)
-    - [5 jan](check_in_date)
-    - [10 jan](check_in_date)
-    - [15 jan](check_in_date)
-    - [20 jan](check_in_date)
-    - [25 jan](check_in_date)
-    - [30 jan](check_in_date)
-    - [1 feb](check_in_date)
-    - [5 feb](check_in_date)
-    - [10 feb](check_in_date)
-    - [14 feb](check_in_date)
-    - [20 feb](check_in_date)
-    - [28 feb](check_in_date)
-    - [1 march](check_in_date)
-    - [5 march](check_in_date)
-    - [10 march](check_in_date)
-    - [15 march](check_in_date)
-    - [20 march](check_in_date)
-    - [25 march](check_in_date)
-    - [1 april](check_in_date)
-    - [5 april](check_in_date)
-    - [10 april](check_in_date)
-    - [15 april](check_in_date)
-    - [20 april](check_in_date)
-    - [1 may](check_in_date)
-    - [5 may](check_in_date)
-    - [7 may](check_in_date)
-    - [10 may](check_in_date)
-    - [15 may](check_in_date)
-    - [20 may](check_in_date)
-    - [1 june](check_in_date)
-    - [5 june](check_in_date)
-    - [10 june](check_in_date)
-    - [15 june](check_in_date)
-    - [20 june](check_in_date)
-    - [1 july](check_in_date)
-    - [5 july](check_in_date)
-    - [10 july](check_in_date)
-    - [15 july](check_in_date)
-    - [20 july](check_in_date)
-    - [1 aug](check_in_date)
-    - [5 aug](check_in_date)
-    - [10 aug](check_in_date)
-    - [15 aug](check_in_date)
-    - [20 aug](check_in_date)
-    - [1 sep](check_in_date)
-    - [5 sep](check_in_date)
-    - [10 sep](check_in_date)
-    - [15 sep](check_in_date)
-    - [20 sep](check_in_date)
-    - [1 oct](check_in_date)
-    - [5 oct](check_in_date)
-    - [10 oct](check_in_date)
-    - [15 oct](check_in_date)
-    - [20 oct](check_in_date)
-    - [1 nov](check_in_date)
-    - [5 nov](check_in_date)
-    - [10 nov](check_in_date)
-    - [15 nov](check_in_date)
-    - [20 nov](check_in_date)
-    - [1 dec](check_in_date)
-    - [5 dec](check_in_date)
-    - [10 dec](check_in_date)
-    - [15 dec](check_in_date)
-    - [20 dec](check_in_date)
-    - [25 dec](check_in_date)
-    - [jan 1](check_in_date)
-    - [jan 10](check_in_date)
-    - [feb 5](check_in_date)
-    - [march 15](check_in_date)
-    - [april 20](check_in_date)
-    - [may 7](check_in_date)
-    - [june 10](check_in_date)
-    - [july 5](check_in_date)
-    - [aug 15](check_in_date)
-    - [sep 2](check_in_date)
-    - [oct 12](check_in_date)
-    - [nov 8](check_in_date)
-    - [dec 25](check_in_date)
-    - check in on [10 june](check_in_date)
-    - my check in date is [1 july](check_in_date)
-    - I will arrive on [15 august](check_in_date)
-    - starting from [3 dec](check_in_date)
-    - arriving on [5 may](check_in_date)
-    - check in is [20 june](check_in_date)
-    - I'll be there on [12 july](check_in_date)
     
-    # Check-out dates
-    - [tomorrow](check_out_date)
-    - [today](check_out_date)
-    - [day after tomorrow](check_out_date)
-    - leaving [tomorrow](check_out_date)
-    - checking out [tomorrow](check_out_date)
-    
-    # Check-out dates
-    - [3 jan](check_out_date)
-    - [8 jan](check_out_date)
-    - [3 jan](check_out_date)
-    - [8 jan](check_out_date)
-    - [12 jan](check_out_date)
-    - [18 jan](check_out_date)
-    - [22 jan](check_out_date)
-    - [28 jan](check_out_date)
-    - [3 feb](check_out_date)
-    - [8 feb](check_out_date)
-    - [12 feb](check_out_date)
-    - [17 feb](check_out_date)
-    - [22 feb](check_out_date)
-    - [3 march](check_out_date)
-    - [8 march](check_out_date)
-    - [12 march](check_out_date)
-    - [18 march](check_out_date)
-    - [22 march](check_out_date)
-    - [28 march](check_out_date)
-    - [3 april](check_out_date)
-    - [8 april](check_out_date)
-    - [12 april](check_out_date)
-    - [18 april](check_out_date)
-    - [22 april](check_out_date)
-    - [3 may](check_out_date)
-    - [8 may](check_out_date)
-    - [10 may](check_out_date)
-    - [12 may](check_out_date)
-    - [18 may](check_out_date)
-    - [22 may](check_out_date)
-    - [3 june](check_out_date)
-    - [8 june](check_out_date)
-    - [12 june](check_out_date)
-    - [18 june](check_out_date)
-    - [22 june](check_out_date)
-    - [3 july](check_out_date)
-    - [8 july](check_out_date)
-    - [12 july](check_out_date)
-    - [18 july](check_out_date)
-    - [22 july](check_out_date)
-    - [3 aug](check_out_date)
-    - [8 aug](check_out_date)
-    - [12 aug](check_out_date)
-    - [18 aug](check_out_date)
-    - [22 aug](check_out_date)
-    - [3 sep](check_out_date)
-    - [8 sep](check_out_date)
-    - [12 sep](check_out_date)
-    - [18 sep](check_out_date)
-    - [22 sep](check_out_date)
-    - [3 oct](check_out_date)
-    - [8 oct](check_out_date)
-    - [12 oct](check_out_date)
-    - [18 oct](check_out_date)
-    - [22 oct](check_out_date)
-    - [3 nov](check_out_date)
-    - [8 nov](check_out_date)
-    - [12 nov](check_out_date)
-    - [18 nov](check_out_date)
-    - [22 nov](check_out_date)
-    - [3 dec](check_out_date)
-    - [8 dec](check_out_date)
-    - [12 dec](check_out_date)
-    - [18 dec](check_out_date)
-    - [22 dec](check_out_date)
-    - [28 dec](check_out_date)
-    - [jan 3](check_out_date)
-    - [jan 12](check_out_date)
-    - [feb 8](check_out_date)
-    - [march 18](check_out_date)
-    - [april 22](check_out_date)
-    - [may 10](check_out_date)
-    - [june 12](check_out_date)
-    - [july 8](check_out_date)
-    - [aug 18](check_out_date)
-    - [sep 4](check_out_date)
-    - [oct 15](check_out_date)
-    - [nov 12](check_out_date)
-    - [dec 28](check_out_date)
-    - check out on [12 june](check_out_date)
-    - leaving on [5 july](check_out_date)
-    - my checkout date is [20 august](check_out_date)
-    - until [8 dec](check_out_date)
-    - departure on [15 may](check_out_date)
-    - checking out on [22 june](check_out_date)
-    - I'll leave on [18 july](check_out_date)
-
-    # Number of guests
-    - [1](number_of_guests)
-    - [2](number_of_guests)
-    - [3](number_of_guests)
-    - [4](number_of_guests)
-    - [5](number_of_guests)
-    - [6](number_of_guests)
-    - [7](number_of_guests)
-    - [8](number_of_guests)
-    - [9](number_of_guests)
-    - [10](number_of_guests)
-    - [11](number_of_guests)
-    - [12](number_of_guests)
-    - [15](number_of_guests)
-    - [20](number_of_guests)
-    - for [1](number_of_guests) person
-    - for [2](number_of_guests) people
-    - for [3](number_of_guests) people
-    - for [4](number_of_guests) people
-    - for [5](number_of_guests) people
-    - for [6](number_of_guests) people
-    - for [8](number_of_guests) people
-    - for [10](number_of_guests) people
-    - [2](number_of_guests) guests
-    - [3](number_of_guests) guests
-    - [4](number_of_guests) guests
-    - [5](number_of_guests) guests
-    - [6](number_of_guests) guests
-    - [7](number_of_guests) guests
-    - [8](number_of_guests) guests
-    - we are [2](number_of_guests) people
-    - we are [3](number_of_guests) people
-    - we are [4](number_of_guests) people
-    - we are [5](number_of_guests) people
-    - booking for [6](number_of_guests)
-    - booking for [4](number_of_guests)
-    - [3](number_of_guests) people
-    - [5](number_of_guests) people
-    - just [1](number_of_guests)
-    - party of [4](number_of_guests)
-    - group of [6](number_of_guests)
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 15
+    - 20
+    - for 1 person
+    - for 2 people
+    - for 3 people
+    - for 4 people
+    - for 5 people
+    - for 6 people
+    - for 8 people
+    - for 10 people
+    - 2 guests
+    - 3 guests
+    - 4 guests
+    - 5 guests
+    - 6 guests
+    - 7 guests
+    - 8 guests
+    - we are 2 people
+    - we are 3 people
+    - we are 4 people
+    - we are 5 people
+    - booking for 6
+    - booking for 4
+    - 3 people
+    - 5 people
+    - just 1
+    - party of 4
+    - group of 6
 
 - intent: goodbye
   examples: |
@@ -448,4 +435,4 @@ nlu:
     - nope
     - hrohdkghdkvn
     - fedwhc
-    - dfkhbfkb 
+    - dfkhbfkb
